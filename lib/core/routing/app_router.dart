@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:juju/features/login/ui/login_screen.dart';
 import 'package:juju/features/register/ui/register_screen.dart';
 import 'package:juju/features/welcome/ui/welcome_screen.dart';
-import 'package:juju/features/party/ui/home_page.dart';
+import 'package:juju/features/home/ui/home_page.dart';
 import 'package:juju/features/party/ui/party_page.dart';
 
 class AppRouter {
