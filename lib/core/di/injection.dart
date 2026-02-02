@@ -10,6 +10,8 @@ import 'package:juju/features/welcome/data/repos/welcome_repo.dart';
 import 'package:juju/features/login/logic/login_cubit.dart';
 import 'package:juju/features/register/logic/register_cubit.dart';
 import 'package:juju/features/sign_out/logic/sign_out_cubit.dart';
+import 'package:juju/features/home/logic/home_cubit.dart';
+import 'package:juju/features/party/logic/party_cubit.dart';
 
 final getIt = GetIt.instance;
 
@@ -49,6 +51,8 @@ Future<void> configureDependencies() async {
   getIt.registerFactory<LoginCubit>(() => LoginCubit(getIt<LoginRepository>()));
   getIt.registerFactory<RegisterCubit>(() => RegisterCubit(getIt<RegisterRepository>()));
   getIt.registerFactory<SignOutCubit>(() => SignOutCubit(getIt<SignOutRepository>(), getIt<WelcomeRepository>()));
+  getIt.registerFactory<HomeCubit>(() => HomeCubit(getIt<FirebaseAuth>(), getIt<WelcomeRepository>()));
+  getIt.registerFactory<PartyCubit>(() => PartyCubit());
 }
 
 // Remaining repository interfaces and models (to be moved later)
